@@ -2,8 +2,8 @@ name: Car Monitor
 
 on:
   schedule:
-    # Каждые 5 минут 24/7 (публичный репо — GitHub Actions бесплатен и безлимитен)
-    - cron: "*/5 * * * *"
+    # Каждые 5 минут на смещённых минутах (меньше задержек у GitHub Actions, чем в :00/:05)
+    - cron: "3,8,13,18,23,28,33,38,43,48,53,58 * * * *"
   workflow_dispatch:
     inputs:
       hours:
