@@ -1,0 +1,23 @@
+{
+  "name": "car-monitor",
+  "version": "1.0.0",
+  "description": "Локальный монитор объявлений об авто в Telegram с фильтрацией через локальную LLM (LM Studio / Qwen)",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "scan": "node src/index.js --scan-only",
+    "dry-scan": "node src/index.js --scan-only --dry-run --hours=168",
+    "bot-setup": "node src/bot-setup.js",
+    "login": "node src/login.js",
+    "login-web": "node src/login-web.js",
+    "chats": "node src/list-chats.js",
+    "search-chats": "node src/search-chats.js",
+    "test-filter": "node src/test-filter.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "puppeteer-core": "^26.3.0",
+    "telegram": "^2.26.22"
+  }
+}

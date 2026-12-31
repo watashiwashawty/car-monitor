@@ -1,0 +1,235 @@
+{
+  "price": {
+    "min": 200000,
+    "max": 500000,
+    "allowMissingPrice": false
+  },
+  "models": [
+    {
+      "canonical": "Hyundai Solaris",
+      "aliases": ["solaris", "солярис", "соляр", "солик", "хендай солярис", "hyundai solaris"]
+    },
+    {
+      "canonical": "Kia Rio",
+      "aliases": ["rio", "рио", "киа рио", "kia rio"]
+    },
+    {
+      "canonical": "Volkswagen Polo",
+      "aliases": ["polo", "поло", "фольксваген поло", "вф поло", "vw polo", "volkswagen polo", "polo sedan", "поло седан"]
+    },
+    {
+      "canonical": "Skoda Rapid",
+      "aliases": ["rapid", "рапид", "шкода рапид", "skoda rapid"]
+    },
+    {
+      "canonical": "Skoda Octavia",
+      "aliases": ["octavia", "октавия", "октавии", "октавию", "шкода октавия", "skoda octavia"]
+    },
+    {
+      "canonical": "Toyota Corolla",
+      "aliases": ["corolla", "королла", "королле", "короллу", "тойота королла", "toyota corolla"]
+    },
+    {
+      "canonical": "Kia Cerato",
+      "aliases": ["cerato", "церато", "серато", "киа церато", "киа серато", "kia cerato"]
+    },
+    {
+      "canonical": "Hyundai Elantra",
+      "aliases": ["elantra", "элантра", "элантре", "элантру", "хендай элантра", "hyundai elantra"]
+    },
+    {
+      "canonical": "Kia Ceed",
+      "aliases": ["ceed", "c'eed", "сид", "киа сид", "kia ceed"]
+    },
+    {
+      "canonical": "Hyundai i30",
+      "aliases": ["i30", "ай30", "ай 30", "хендай i30", "hyundai i30"]
+    },
+    {
+      "canonical": "Volkswagen Jetta",
+      "aliases": ["jetta", "джетта", "джета", "vw jetta", "фольксваген джетта"]
+    },
+    {
+      "canonical": "Volkswagen Golf",
+      "aliases": ["vw golf", "volkswagen golf", "фольксваген гольф", "гольф 5", "гольф 6", "гольф 7", "golf 5", "golf 6", "golf 7", "гольф"]
+    },
+    {
+      "canonical": "Skoda Fabia",
+      "aliases": ["fabia", "фабия", "фабиа", "шкода фабия", "skoda fabia"]
+    },
+    {
+      "canonical": "Ford Focus",
+      "aliases": ["focus", "фокус", "форд фокус", "ford focus"]
+    },
+    {
+      "canonical": "Chevrolet Lacetti",
+      "aliases": ["lacetti", "лачетти", "лачети", "шевроле лачетти", "chevrolet lacetti"]
+    },
+    {
+      "canonical": "Chevrolet Cruze",
+      "aliases": ["cruze", "круз", "шевроле круз", "chevrolet cruze"]
+    },
+    {
+      "canonical": "Chevrolet Aveo",
+      "aliases": ["aveo", "авео", "шевроле авео", "chevrolet aveo"]
+    },
+    {
+      "canonical": "Chevrolet Cobalt",
+      "aliases": ["cobalt", "кобальт", "шевроле кобальт", "chevrolet cobalt", "ravon r4", "равон р4"]
+    },
+    {
+      "canonical": "Renault Logan",
+      "aliases": ["logan", "логан", "рено логан", "renault logan"]
+    },
+    {
+      "canonical": "Renault Sandero",
+      "aliases": ["sandero", "сандеро", "степвей", "stepway", "рено сандеро", "renault sandero"]
+    },
+    {
+      "canonical": "Renault Fluence",
+      "aliases": ["fluence", "флюенс", "рено флюенс", "renault fluence"]
+    },
+    {
+      "canonical": "Nissan Almera",
+      "aliases": ["almera", "альмера", "алмера", "ниссан альмера", "nissan almera"]
+    },
+    {
+      "canonical": "Mitsubishi Lancer",
+      "aliases": ["lancer", "лансер", "ланцер", "митсубиси лансер", "mitsubishi lancer"]
+    },
+    {
+      "canonical": "Mazda 3",
+      "aliases": ["mazda 3", "mazda3", "мазда 3", "мазда3", "матрешка", "матрёшка"]
+    },
+    {
+      "canonical": "Honda Civic",
+      "aliases": ["civic", "цивик", "сивик", "хонда цивик", "honda civic"]
+    },
+    {
+      "canonical": "Opel Astra",
+      "aliases": ["astra", "астра", "опель астра", "opel astra"]
+    },
+    {
+      "canonical": "Toyota Yaris / Vitz",
+      "aliases": ["yaris", "ярис", "vitz", "витц", "витз", "toyota yaris", "toyota vitz"]
+    },
+    {
+      "canonical": "Toyota Passo",
+      "aliases": ["passo", "пассо", "пасо", "toyota passo"]
+    },
+    {
+      "canonical": "Toyota Corolla Axio / Fielder",
+      "aliases": ["axio", "аксио", "fielder", "филдер", "фиелдер", "corolla axio", "corolla fielder"]
+    },
+    {
+      "canonical": "Honda Fit / Jazz",
+      "aliases": ["honda fit", "хонда фит", "фит", "fit", "honda jazz", "хонда джаз", "джаз", "jazz"]
+    },
+    {
+      "canonical": "Honda City",
+      "aliases": ["honda city", "хонда сити", "fit aria", "фит ария"]
+    },
+    {
+      "canonical": "Mazda 2 / Demio",
+      "aliases": ["mazda 2", "mazda2", "мазда 2", "мазда2", "demio", "демио"]
+    },
+    {
+      "canonical": "Suzuki Swift",
+      "aliases": ["swift", "свифт", "сузуки свифт", "suzuki swift"]
+    },
+    {
+      "canonical": "Geely Emgrand",
+      "aliases": ["emgrand", "эмгранд", "емгранд", "geely emgrand", "джили эмгранд"]
+    },
+    {
+      "canonical": "Kia Soul",
+      "aliases": ["kia soul", "киа соул", "соул", "soul"]
+    },
+    {
+      "canonical": "Lada Vesta",
+      "aliases": ["vesta", "веста", "весту", "весте", "весты", "лада веста", "lada vesta", "ваз веста", "веста св", "vesta sw", "веста кросс", "vesta cross"]
+    }
+  ],
+  "geo": {
+    "center": "Уфа",
+    "radiusKm": 400,
+    "assumeLocalIfCityMissing": true,
+    "allowedRegionsAndCities": [
+      "уфа", "стерлитамак", "салават", "ишимбай", "нефтекамск", "октябрьский",
+      "туймазы", "белебей", "белорецк", "сибай", "кумертау", "мелеуз",
+      "бирск", "благовещенск", "давлеканово", "чишмы", "иглино", "дюртюли",
+      "учалы", "янаул", "башкирия", "башкортостан", "рб",
+      "набережные челны", "челны", "альметьевск", "нижнекамск", "бугульма",
+      "лениногорск", "елабуга", "оренбург", "бузулук", "орск",
+      "магнитогорск", "златоуст", "миасс", "чебаркуль", "сатка",
+      "троицк", "челябинск", "ижевск", "сарапул", "воткинск", "чайковский"
+    ]
+  },
+  "sources": {
+    "telegramFolder": "",
+    "webGroups": [
+      {
+        "id": "-1001687582381",
+        "name": "Перекуп Уфа (обсуждения)",
+        "parentChannel": "@perekup_ufa",
+        "parentChannelId": "-1001903382439",
+        "local": true,
+        "enabled": true
+      },
+      {
+        "id": "-1001326695100",
+        "name": "Лютый перекуп$ (обсуждения)",
+        "parentChannel": "@lutiyperek",
+        "parentChannelId": "-1002632065662",
+        "local": true,
+        "enabled": true
+      }
+    ],
+    "chats": [
+      { "id": "@perekup_ufa", "name": "Перекуп Уфа", "local": true, "enabled": true, "includeDiscussion": true },
+      { "id": "@lutiyperek", "name": "Лютый перекуп$", "local": true, "enabled": true, "includeDiscussion": true },
+      { "id": "@avtorynok_ufa_rb", "name": "Авторынок. Уфа/Башкортостан", "local": true, "enabled": true },
+      { "id": "@perek_s_chiki", "name": "ПЕРЕК С ЧИКИ (Уфа / РБ)", "local": true, "enabled": true },
+      { "id": "@autoufa702", "name": "Ниже рынка Уфа", "local": true, "enabled": true },
+      { "id": "@ufaavto_rynok", "name": "Авторынок Башкортостан", "local": true, "enabled": true },
+      { "id": "@nizhe_rynka_ufa", "name": "Ниже рынка Уфа | Перекуп", "local": true, "enabled": true },
+      { "id": "@avto_bashkortostan", "name": "Авторынок Башкортостан", "local": true, "enabled": true },
+      { "id": "@ufavito", "name": "НИЖЕ РЫНКА УФА РБ", "local": true, "enabled": true },
+      { "id": "@orenburgavto156", "name": "Авторынок Оренбург", "local": true, "enabled": true },
+      { "id": "@AtvoChelyabinsk", "name": "Авторынок Челябинск / область", "local": true, "enabled": true },
+
+      { "id": "@avtonizok", "name": "АвтоРынок РФ", "local": false, "enabled": true },
+      { "id": "@avtonizhepro", "name": "АВТО НИЖЕ РЫНКА РФ", "local": false, "enabled": true },
+      { "id": "@perecup_rf", "name": "ПЕРЕКУПЫ РФ", "local": false, "enabled": true },
+
+      { "id": "@rinok_ufa", "name": "АВТОРЫНОК УФА | Башкортостан", "local": true, "enabled": false, "mtprotoOnly": true },
+      { "id": "@avtorynok02", "name": "Авторынок УФА", "local": true, "enabled": false, "mtprotoOnly": true },
+      { "id": "@bashavto02", "name": "Авторынок Башкортостана", "local": true, "enabled": false, "mtprotoOnly": true },
+      { "id": "@Avtobazar702", "name": "Авторынок Россия - Уфа", "local": true, "enabled": false, "mtprotoOnly": true },
+      { "id": "@avto_702", "name": "АВТОРЫНОК УФА БАШКОРТОСТАН", "local": true, "enabled": false, "mtprotoOnly": true },
+      { "id": "@AvtorinokMagnitigorska", "name": "Авторынок Магнитогорск", "local": true, "enabled": false, "mtprotoOnly": true },
+      { "id": "@tytavto", "name": "Оренбург АВТО | Купи/Продай", "local": true, "enabled": false, "mtprotoOnly": true },
+      { "id": "@avtorinokchelyabinsk1", "name": "АВТОРЫНОК ЧЕЛЯБИНСК", "local": true, "enabled": false, "mtprotoOnly": true },
+      { "id": "@autorynok_chelyabinska", "name": "Авторынок Челябинска | Автобарахолка", "local": true, "enabled": false, "mtprotoOnly": true }
+    ]
+  },
+  "filters": {
+    "rejectNotRunning": true,
+    "rejectDocIssues": true,
+    "rejectTaxiBadCondition": true,
+    "rejectPoorCondition": true,
+    "minAiScore": 5,
+    "useLlm": true,
+    "fallbackIfLlmOffline": "rule_only"
+  },
+  "monitor": {
+    "albumWaitMs": 2500,
+    "backfillHoursOnStart": 0,
+    "scanDefaultHours": 24,
+    "maxBackfillPerChat": 100,
+    "dedupTtlDays": 14,
+    "maxPhotosPerPost": 4,
+    "pollIntervalSec": 90,
+    "webMaxPagesOnScan": 3
+  }
+}
